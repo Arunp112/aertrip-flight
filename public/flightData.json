@@ -1,0 +1,286 @@
+{
+  "routes": [
+    {
+      "id": "MUM-DEL",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "code_from": "BOM",
+      "code_to": "DEL"
+    },
+    {
+      "id": "DEL-BAN",
+      "from": "Delhi",
+      "to": "Bangalore",
+      "code_from": "DEL",
+      "code_to": "BLR"
+    },
+    {
+      "id": "MUM-BAN",
+      "from": "Mumbai",
+      "to": "Bangalore",
+      "code_from": "BOM",
+      "code_to": "BLR"
+    },
+    {
+      "id": "DEL-HYD",
+      "from": "Delhi",
+      "to": "Hyderabad",
+      "code_from": "DEL",
+      "code_to": "HYD"
+    },
+    {
+      "id": "MUM-GOA",
+      "from": "Mumbai",
+      "to": "Goa",
+      "code_from": "BOM",
+      "code_to": "GOA"
+    },
+    {
+      "id": "BAN-HYD",
+      "from": "Bangalore",
+      "to": "Hyderabad",
+      "code_from": "BLR",
+      "code_to": "HYD"
+    }
+  ],
+  "f": {
+    "pr": {
+      "min": 2000,
+      "max": 50000
+    },
+    "dt": {
+      "min": "2025-12-09T06:00:00",
+      "max": "2025-12-09T23:00:00"
+    },
+    "at": {
+      "min": "2025-12-09T09:00:00",
+      "max": "2025-12-10T06:00:00"
+    },
+    "tt": {
+      "min": 120,
+      "max": 1440
+    }
+  },
+  "j": [
+    {
+      "id": 1,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T06:30:00",
+      "to": "Delhi",
+      "at": "2025-12-09T08:45:00",
+      "al": "Air India",
+      "ft": 135,
+      "farepr": 5499,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 2,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T08:00:00",
+      "to": "Delhi",
+      "at": "2025-12-09T10:15:00",
+      "al": "Indigo",
+      "ft": 135,
+      "farepr": 4299,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 3,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T10:45:00",
+      "to": "Delhi",
+      "at": "2025-12-09T13:00:00",
+      "al": "SpiceJet",
+      "ft": 135,
+      "farepr": 3999,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 4,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T12:15:00",
+      "to": "Delhi",
+      "at": "2025-12-09T14:30:00",
+      "al": "GoAir",
+      "ft": 135,
+      "farepr": 6299,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 5,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T14:00:00",
+      "to": "Delhi",
+      "at": "2025-12-09T16:20:00",
+      "al": "Air India",
+      "ft": 140,
+      "farepr": 7499,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 6,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T16:30:00",
+      "to": "Delhi",
+      "at": "2025-12-09T18:45:00",
+      "al": "Vistara",
+      "ft": 135,
+      "farepr": 8999,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 7,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T18:00:00",
+      "to": "Delhi",
+      "at": "2025-12-09T20:15:00",
+      "al": "Indigo",
+      "ft": 135,
+      "farepr": 5999,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 8,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T20:15:00",
+      "to": "Delhi",
+      "at": "2025-12-10T22:30:00",
+      "al": "SpiceJet",
+      "ft": 135,
+      "farepr": 4799,
+      "route": "MUM-DEL"
+    },
+    {
+      "id": 9,
+      "fr": "Delhi",
+      "dt": "2025-12-09T07:00:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T09:30:00",
+      "al": "Air India",
+      "ft": 150,
+      "farepr": 5799,
+      "route": "DEL-BAN"
+    },
+    {
+      "id": 10,
+      "fr": "Delhi",
+      "dt": "2025-12-09T10:30:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T13:00:00",
+      "al": "Indigo",
+      "ft": 150,
+      "farepr": 4599,
+      "route": "DEL-BAN"
+    },
+    {
+      "id": 11,
+      "fr": "Delhi",
+      "dt": "2025-12-09T13:30:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T16:00:00",
+      "al": "GoAir",
+      "ft": 150,
+      "farepr": 5199,
+      "route": "DEL-BAN"
+    },
+    {
+      "id": 12,
+      "fr": "Delhi",
+      "dt": "2025-12-09T17:00:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T19:30:00",
+      "al": "SpiceJet",
+      "ft": 150,
+      "farepr": 3999,
+      "route": "DEL-BAN"
+    },
+    {
+      "id": 13,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T09:00:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T11:30:00",
+      "al": "Vistara",
+      "ft": 150,
+      "farepr": 6499,
+      "route": "MUM-BAN"
+    },
+    {
+      "id": 14,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T15:00:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T17:30:00",
+      "al": "Air India",
+      "ft": 150,
+      "farepr": 5999,
+      "route": "MUM-BAN"
+    },
+    {
+      "id": 15,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T19:00:00",
+      "to": "Bangalore",
+      "at": "2025-12-09T21:30:00",
+      "al": "Indigo",
+      "ft": 150,
+      "farepr": 4799,
+      "route": "MUM-BAN"
+    },
+    {
+      "id": 16,
+      "fr": "Delhi",
+      "dt": "2025-12-09T08:15:00",
+      "to": "Hyderabad",
+      "at": "2025-12-09T11:00:00",
+      "al": "Indigo",
+      "ft": 165,
+      "farepr": 5299,
+      "route": "DEL-HYD"
+    },
+    {
+      "id": 17,
+      "fr": "Delhi",
+      "dt": "2025-12-09T12:30:00",
+      "to": "Hyderabad",
+      "at": "2025-12-09T15:15:00",
+      "al": "Air India",
+      "ft": 165,
+      "farepr": 6199,
+      "route": "DEL-HYD"
+    },
+    {
+      "id": 18,
+      "fr": "Delhi",
+      "dt": "2025-12-09T18:00:00",
+      "to": "Hyderabad",
+      "at": "2025-12-09T20:45:00",
+      "al": "SpiceJet",
+      "ft": 165,
+      "farepr": 4299,
+      "route": "DEL-HYD"
+    },
+    {
+      "id": 19,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T11:00:00",
+      "to": "Goa",
+      "at": "2025-12-09T12:30:00",
+      "al": "Indigo",
+      "ft": 90,
+      "farepr": 3299,
+      "route": "MUM-GOA"
+    },
+    {
+      "id": 20,
+      "fr": "Mumbai",
+      "dt": "2025-12-09T16:00:00",
+      "to": "Goa",
+      "at": "2025-12-09T17:30:00",
+      "al": "GoAir",
+      "ft": 90,
+      "farepr": 2999,
+      "route": "MUM-GOA"
+    }
+  ]
+}
